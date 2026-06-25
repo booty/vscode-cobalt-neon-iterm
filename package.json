@@ -1,0 +1,22 @@
+{
+  "name": "cobalt-neon-iterm-vscode",
+  "displayName": "Cobalt Neon iTerm",
+  "description": "VS Code color theme derived from vazquez/cobalt-neon-iterm.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Cobalt Neon iTerm",
+        "uiTheme": "vs-dark",
+        "path": "./themes/cobalt-neon-iterm-color-theme.json"
+      }
+    ]
+  }
+}
